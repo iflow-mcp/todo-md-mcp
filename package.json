@@ -1,5 +1,5 @@
 {
-  "name": "@danjdewhurst/todo-md-mcp",
+  "name": "@iflow-mcp/todo-md-mcp",
   "version": "0.1.6",
   "description": "MCP server for managing todos in markdown files",
   "license": "MIT",
